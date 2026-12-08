@@ -4,12 +4,15 @@ Context menyediakan cara untuk passing data lewat component tree tanpa harus pas
 
 [Dokumentasi Hooks Context](https://react.dev/reference/react/hooks#context-hooks)
 
-## React Context vs React Redux
-Keduanya bisa dimanfaatkan untuk state management. Jika hanya ingin ngindarin passing props secara manual, kita bisa menggunakan **context** (karena lebih simple), di sisi lain, **redux** lebih powerful dan lebih berguna untuk manage banyak data & request APIs
+## React Context vs Zustand
+Zustand = State Management
+Context = Bukan State Management, tapi bisa digunakan untuk state management sederhana
 
-Perbedaan antara context dan redux ada di cara mereka handle perubahan state
-- Context : handle perubahan statenya di level component, terjadinya per component
-- Redux : handle perubahan statenya di store central, centralized approach
+Perbedaan antara context dan zustand ada di cara mereka handle perubahan state
+- Context : handle perubahan state per component, decentralized approach
+- Zustand : handle perubahan state di satu tempat, centralized approach
+
+Bedasarkan perbedaan tersebut, context lebih cocok digunakan untuk state yang tidak terlalu sering berubah, sedangkan zustand lebih cocok digunakan untuk state yang sering berubah.
 
 ## Use cases
 ### Context
@@ -19,7 +22,8 @@ Perbedaan antara context dan redux ada di cara mereka handle perubahan state
 
 [Dokumentasi penggunaan context](https://react.dev/learn/passing-data-deeply-with-context)
 
-### Redux
-- Aplikasinya punya banyak data yang dibutuhkan oleh banyak komponen
-- Aplikasinya memiliki state yang diupdate secara berkala
-- Logic untuk update state aplikasi nya kompleks
+### Zustand
+- Fetching data dari API
+- Form state management
+- State yang sering berubah (misal: counter, toggle, dll)
+- State yang digunakan di banyak component (misal: data user yang digunakan di banyak component)
