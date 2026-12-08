@@ -6,6 +6,7 @@ Context menyediakan cara untuk passing data lewat component tree tanpa harus pas
 
 ## React Context vs Zustand
 Zustand = State Management
+
 Context = Bukan State Management, tapi bisa digunakan untuk state management sederhana
 
 Perbedaan antara context dan zustand ada di cara mereka handle perubahan state
